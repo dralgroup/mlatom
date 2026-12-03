@@ -22,7 +22,7 @@ Python dependencies and the `mlatom` command.
 python3 -m pip install -U mlatom
 ```
 
-- Runs on **Linux**; requires **Python ≥ 3.9**.
+- Runs on **Linux**; requires **Python 3.10–3.12**.
 - Optional third-party interfaces (Gaussian, ORCA, PySCF, MNDO, …) are set up
   separately — see the [installation guide](http://mlatom.com/docs/installation.html).
 - **AIQM3** is included in MLatom starting with **3.27.0**. Unpublished methods

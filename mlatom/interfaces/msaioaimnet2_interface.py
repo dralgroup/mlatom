@@ -11,7 +11,7 @@ try:
     import aimnetex
 except ImportError as error:
     raise ImportError('MS-AIOAIMNet2 models, including OMNI-P3x, need the aimnetex package: '
-                      'pip install "git+https://github.com/mmartyka/aimnetex"') from error
+                      'install MLatom 3.28.1 with Python 3.10–3.12') from error
 
 import mlatom as ml
 from mlatom import model_cls

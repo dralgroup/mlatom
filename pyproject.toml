@@ -15,7 +15,7 @@ name = "mlatom"
 dynamic = ["version"]
 description = "A Package for AI-enhanced computational chemistry"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10,<3.13"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Pavlo O. Dral", email = "admin@mlatom.com" }]
 classifiers = [
@@ -28,6 +28,7 @@ classifiers = [
 ]
 dependencies = [
     "numpy<2",
+    "aimnetex==0.1.0",
     "scipy",
     "h5py",
     "pyh5md",

@@ -7,6 +7,9 @@ Dates are given as DD.MM.YYYY. Versions are available on
 [PyPI](https://pypi.org/project/mlatom/) and
 [GitHub](https://github.com/dralgroup/mlatom).
 
+## [3.28.1] – 03.12.2026
+- MLatom 3.28.1 supports Python 3.10–3.12 and installs the OMNI-P3x and MS-AIOAIMNet2 backend from PyPI.
+
 ## [3.28.0] – 25.11.2026
 - New: OMNI-P3x, a universal neural-network potential for ground and singlet
   excited states with ensemble prediction, fine-tuning and three levels of theory.

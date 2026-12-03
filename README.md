@@ -43,7 +43,6 @@ That pulls in the required dependencies automatically (including the PyTorch/Tor
 | --- | --- |
 | PySCF methods: single point, TDDFT, frequencies and thermochemistry, densities, Raman | `pip install pyscf` |
 | AIMNet2 models | `pip install "aimnet==0.0.1"` (the version MLatom's interface targets; newer `aimnet` releases are a rewrite that does not work with the shipped models) |
-| OMNI-P3x and MS-AIOAIMNet2 (Python 3.10 or newer) | `python -m pip install "git+https://github.com/mmartyka/aimnetex@v0.1.0"` |
 | format conversions (SMILES to xyz and back) | `conda install -c conda-forge openbabel` |
 | the ASE interface (ASE optimizers and dynamics) and MACE | `pip install ase` |
 | KREG_API backend (`ml_program='MLatomF'` needs none of this) | `conda install -c conda-forge mkl mkl-service` |
